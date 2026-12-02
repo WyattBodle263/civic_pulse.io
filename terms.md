@@ -1,5 +1,5 @@
 ---
-title: Civic Pulse Terms of Use
+title: Yea & Nay Terms of Use
 layout: default
 ---
 
@@ -8,7 +8,7 @@ layout: default
 **Effective date:** December 2, 2026
 
 These Terms of Use ("Terms") are an agreement between you and Wyatt Bodle
-("we," "us") about your use of the Civic Pulse mobile app (the "App"). By
+("we," "us") about your use of the Yea & Nay mobile app (the "App"). By
 using the App, you agree to these Terms and to our
 [Privacy Policy](privacy). If you do not agree, do not use the App.
 
@@ -19,7 +19,7 @@ where you live. The App is intended for use in the United States.
 
 ## 2. What the App is, and is not
 
-- **Independent.** Civic Pulse is an independent app. It is **not affiliated
+- **Independent.** Yea & Nay is an independent app. It is **not affiliated
   with, endorsed by, or acting on behalf of** the U.S. Congress, the House of
   Representatives, the Senate, the U.S. Census Bureau, any other government
   agency, any elected official, political party, or campaign.

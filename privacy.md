@@ -1,5 +1,5 @@
 ---
-title: Civic Pulse Privacy Policy
+title: Yea & Nay Privacy Policy
 layout: default
 ---
 
@@ -7,11 +7,11 @@ layout: default
 
 **Effective date:** December 2, 2026
 
-Civic Pulse ("Civic Pulse," "we," "us") is a mobile app that shows how members
+Yea & Nay ("Yea & Nay," "we," "us") is a mobile app that shows how members
 of the U.S. Congress vote and lets you record whether you support or oppose
 those votes. It is operated by Wyatt Bodle ("the operator").
 
-We built Civic Pulse to collect as little as possible. There is no sign-up, no
+We built Yea & Nay to collect as little as possible. There is no sign-up, no
 name, no email, no phone number, no advertising, no analytics, and no tracking
 across other apps or websites. We do not sell or rent personal information,
 and we do not share it for advertising.
@@ -163,7 +163,7 @@ authorized agent, and you may appeal a decision by replying to our response.
 
 ## 7. Children
 
-Civic Pulse is not directed to children under 13, and we do not knowingly
+Yea & Nay is not directed to children under 13, and we do not knowingly
 collect personal information from them. If you believe a child under 13 has
 used the app, email wyatt.bodle@icloud.com and we will delete the related data.
 
@@ -177,7 +177,7 @@ security.
 
 ## 9. United States only
 
-Civic Pulse is intended for use in the United States, and information is
+Yea & Nay is intended for use in the United States, and information is
 processed and stored in the United States.
 
 ## 10. Changes

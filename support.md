@@ -1,5 +1,5 @@
 ---
-title: Civic Pulse Help & Support
+title: Yea & Nay Help & Support
 layout: default
 ---
 
@@ -33,8 +33,8 @@ shown. Your individual reactions are private.
 No. Use the Call, Contact and Website links on each member's page to reach
 them directly.
 
-**Is Civic Pulse run by the government?**
-No. Civic Pulse is an independent app and is not affiliated with Congress,
+**Is Yea & Nay run by the government?**
+No. Yea & Nay is an independent app and is not affiliated with Congress,
 any government agency, or any elected official. Vote data comes from the U.S.
 House Clerk, the U.S. Senate, and the U.S. Census Bureau.
 
@@ -49,7 +49,7 @@ your district, verification, reactions and anonymous account from our
 servers and your phone, and removes your reactions from public totals.
 
 **If you no longer have the app:** Email wyatt.bodle@icloud.com with the subject
-"Delete my data". Because Civic Pulse has no names or emails, we can only
+"Delete my data". Because Yea & Nay has no names or emails, we can only
 find your data from inside the app. If you uninstalled it, your anonymous
 account can no longer be used and nothing in its data identifies you, but
 its reactions still count in totals. To remove them, reinstall isn't enough:
